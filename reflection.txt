@@ -1,0 +1,144 @@
+================================================================================
+LAB 13 - REFLECTION: Concurrency & Parallelism in Python
+================================================================================
+
+Student Name: ___________________________
+Date: ___________________________
+
+Instructions: After completing all tasks, write 5-7 sentences reflecting on
+your learning experience. Answer the questions below honestly and thoughtfully.
+
+================================================================================
+REFLECTION QUESTIONS
+================================================================================
+
+1. What accelerated with threads in your experiments?
+   (Describe which tasks benefited from threading and why)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+2. What accelerated with processes (multiprocessing)?
+   (Describe which tasks benefited from multiprocessing and why)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+3. When would asyncio be a better choice?
+   (Think about scenarios where neither threading nor multiprocessing is ideal)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+4. What mistakes did you make during the lab?
+   (Be honest - mistakes are learning opportunities!)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+5. What became clearer about the GIL (Global Interpreter Lock)?
+   (Explain your understanding of how GIL affects Python concurrency)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+6. Most surprising discovery:
+   (What result or concept surprised you the most?)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+7. How will you apply this knowledge in real projects?
+   (Give a concrete example of where you might use these concepts)
+
+   Answer:
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+   ___________________________________________________________________________
+
+
+================================================================================
+PERFORMANCE SUMMARY (Fill in your results)
+================================================================================
+
+Task 1 - I/O-Bound (URL Downloads):
+  Sequential time:       __________ seconds
+  Threading time:        __________ seconds
+  Speedup:               __________x
+
+Task 2 - CPU-Bound (Fibonacci):
+  Sequential time:       __________ seconds
+  Threading time:        __________ seconds
+  Multiprocessing time:  __________ seconds
+  Threading speedup:     __________x
+  Multiprocessing speedup: __________x
+
+Task 4 - Race Condition:
+  Without Lock - Final counter value: __________ (Expected: __________)
+  With Lock - Final counter value:    __________ (Expected: __________)
+
+================================================================================
+KEY TAKEAWAYS (Write your top 3 insights)
+================================================================================
+
+1. ___________________________________________________________________________
+   ___________________________________________________________________________
+
+2. ___________________________________________________________________________
+   ___________________________________________________________________________
+
+3. ___________________________________________________________________________
+   ___________________________________________________________________________
+
+================================================================================
+UNDERSTANDING CHECK
+================================================================================
+
+Rate your understanding (1-5, where 5 is complete understanding):
+
+___ Difference between concurrency and parallelism
+___ How the GIL works and its impact
+___ When to use threading vs multiprocessing
+___ How to measure performance
+___ Race conditions and how to prevent them
+___ Choosing the right tool for different tasks
+
+================================================================================
+QUESTIONS OR TOPICS TO EXPLORE FURTHER
+================================================================================
+
+(What are you still curious about or want to learn more deeply?)
+
+___________________________________________________________________________
+___________________________________________________________________________
+___________________________________________________________________________
+
+================================================================================
+END OF REFLECTION
+================================================================================
+
+Great job completing Lab 13! You now understand:
+✓ The difference between concurrency and parallelism
+✓ How Python's GIL affects performance
+✓ When to use threading, multiprocessing, or asyncio
+✓ How to measure and compare performance
+✓ The dangers of race conditions and how to fix them
+
+This knowledge is essential for writing efficient Python applications!
